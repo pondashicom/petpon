@@ -7,6 +7,10 @@
 
 > 「外出先からペットの様子をちょっとだけ見たいときがある」──そんなニーズに。
 
+
+[![Watch the video](https://img.youtube.com/vi/L6f4xsfl86c/0.jpg)](https://youtu.be/L6f4xsfl86c)
+
+
 ---
 
 ## 特長
