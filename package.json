@@ -18,7 +18,8 @@
     },
     "devDependencies": {
         "electron": "^30.0.0",
-        "electron-builder": "^24.9.1"
+        "electron-builder": "^24.9.1",
+        "license-checker": "^25.0.1"
     },
     "build": {
         "appId": "com.petpon.app",
