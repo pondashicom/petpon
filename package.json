@@ -1,0 +1,49 @@
+{
+    "name": "PET-PON",
+    "productName": "PET-PON",
+    "version": "1.0.0",
+    "description": "Jitsi Meet × Google Sheets で作るシンプル軽量ペットカメラ",
+    "main": "main.js",
+    "author": "tetsu suzuki",
+    "license": "MIT",
+    "private": false,
+    "scripts": {
+        "start": "electron .",
+        "dist": "electron-builder -w",
+        "pack": "electron-builder --dir"
+    },
+    "dependencies": {
+        "electron-store": "^8.1.0",
+        "iconv-lite": "^0.6.3"
+    },
+    "devDependencies": {
+        "electron": "^30.0.0",
+        "electron-builder": "^24.9.1"
+    },
+    "build": {
+        "appId": "com.petpon.app",
+        "productName": "PET-PON",
+        "directories": {
+            "buildResources": "assets"
+        },
+        "files": [
+            "main.js",
+            "preload.js",
+            "renderer/**/*",
+            "assets/**/*",
+            "package.json"
+        ],
+        "win": {
+            "icon": "assets/icons/pet-pon.ico",
+            "target": [
+                "nsis"
+            ]
+        },
+        "nsis": {
+            "oneClick": true,
+            "perMachine": false,
+            "allowElevation": true,
+            "allowToChangeInstallationDirectory": false
+        }
+    }
+}
